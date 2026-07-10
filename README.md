@@ -180,7 +180,7 @@ erDiagram
 ```bash
 # 1. 克隆项目
 git clone https://github.com/tracy346454/campus-delivery-db.git
-cd campus_delivery_project
+cd campus-delivery-db
 
 # 2. 创建虚拟环境
 python -m venv venv
